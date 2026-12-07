@@ -103,3 +103,9 @@ input[type="submit"]:hover {
     color: #b00020;
     font-weight: bold;
 }
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
