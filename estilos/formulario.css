@@ -98,3 +98,8 @@ input[type="submit"]:hover {
         padding: 2rem;
     }
 }
+
+.obrigatorio {
+    color: #b00020;
+    font-weight: bold;
+}
