@@ -17,6 +17,22 @@ const gatos = [
     }
 ];
 
+function mostrarGatos() {
+    const lista = document.querySelector("#lista-gatos");
+
+    if (!lista) {
+        return;
+    }
+
+    lista.innerHTML = "";
+
+    gatos.forEach((gato) => {
+        const item = document.createElement("li");
+        item.textContent = `${gato.nome} - personalidade ${gato.personalidade}.`;
+        lista.appendChild(item);
+    });
+}
+
 function escolherGato() {
     const numero = Math.floor(Math.random() * gatos.length);
     const gato = gatos[numero];
@@ -24,9 +40,11 @@ function escolherGato() {
     const resultado = document.querySelector("#resultado");
 
     if (gato.personalidade === "tranquila") {
-        resultado.textContent = `${gato.nome} é conhecido por sua personalidade tranquila.`;
+        resultado.textContent =
+            `${gato.nome} é conhecido por sua personalidade tranquila.`;
     } else {
-        resultado.textContent = `${gato.nome} é conhecido por ser ${gato.personalidade}.`;
+        resultado.textContent =
+            `${gato.nome} é conhecido por ser ${gato.personalidade}.`;
     }
 }
 
@@ -40,12 +58,14 @@ function registrarVisita() {
     const contador = document.querySelector("#contador-visitas");
 
     if (contador) {
-        contador.textContent = `Você já visitou esta página ${visitas} vez(es).`;
+        contador.textContent =
+            `Você já visitou esta página ${visitas} vez(es).`;
     }
 }
 
 document.addEventListener("DOMContentLoaded", () => {
     registrarVisita();
+    mostrarGatos();
 
     const botao = document.querySelector("#botao-gato");
 
