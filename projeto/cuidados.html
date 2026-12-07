@@ -10,6 +10,7 @@
     <title>Cuidados com Gatos | Mundo dos Gatos</title>
 
     <link rel="stylesheet" href="estilos/estilo.css">
+    <script src="scripts/script.js" defer></script>
 </head>
 
 <body>
@@ -20,6 +21,7 @@
         <nav>
             <a href="index.html">Início</a>
             <a href="cuidados.html">Cuidados</a>
+            <a href="racas.html">Raças</a>
             <a href="planejamentodosite.html">Planejamento</a>
         </nav>
     </header>
@@ -89,6 +91,48 @@
                 interagir com seu gato. Respeitar o espaço e o comportamento
                 de cada animal ajuda a construir uma relação de confiança.
             </p>
+        </section>
+
+        <section>
+            <h2>Compartilhe sua experiência</h2>
+
+            <p>
+                Conte um pouco sobre os cuidados que você oferece ao seu gato.
+            </p>
+
+            <form id="formulario-gato">
+
+                <label for="nome">Seu nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">Seu e-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="cuidado">
+                    Qual cuidado você considera mais importante?
+                </label>
+
+                <select id="cuidado" name="cuidado" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="alimentacao">Alimentação</option>
+                    <option value="higiene">Higiene</option>
+                    <option value="saude">Saúde</option>
+                    <option value="seguranca">Ambiente seguro</option>
+                </select>
+
+                <label for="mensagem">Sua experiência:</label>
+
+                <textarea
+                    id="mensagem"
+                    name="mensagem"
+                    rows="5"
+                    required></textarea>
+
+                <button type="submit">Enviar avaliação</button>
+
+            </form>
+
+            <p id="mensagem-formulario"></p>
         </section>
 
     </main>
