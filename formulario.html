@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Formulário de avaliação de produto">
+    <meta name="description" content="Formulário para avaliar produtos, registrar sua experiência de uso e compartilhar sua opinião.">
     <meta name="author" content="Luciane Zuse Matias">
     <title>Avaliação de Produto</title>
 
@@ -19,35 +19,44 @@
     <main>
         <form method="get" action="avaliacao.html">
 
-            <label for="produto">Nome do Produto <span class="obrigatorio">*</span></label>
+            <label for="produto">
+                Nome do Produto <span class="obrigatorio">*</span>
+            </label>
+
             <select id="produto" name="produto" required>
                 <option value="" disabled selected>Selecione um Produto...</option>
             </select>
 
             <fieldset>
-                <legend>Classificação Geral <span class="obrigatorio">*</span></legend>
+                <legend>
+                    Classificação Geral <span class="obrigatorio">*</span>
+                </legend>
 
                 <label for="rating1">☆</label>
                 <input type="radio" id="rating1" name="rating" value="1" required>
 
                 <label for="rating2">☆☆</label>
-                <input type="radio" id="rating2" name="rating" value="2">
+                <input type="radio" id="rating2" name="rating" value="2" required>
 
                 <label for="rating3">☆☆☆</label>
-                <input type="radio" id="rating3" name="rating" value="3">
+                <input type="radio" id="rating3" name="rating" value="3" required>
 
                 <label for="rating4">☆☆☆☆</label>
-                <input type="radio" id="rating4" name="rating" value="4">
+                <input type="radio" id="rating4" name="rating" value="4" required>
 
                 <label for="rating5">☆☆☆☆☆</label>
-                <input type="radio" id="rating5" name="rating" value="5">
+                <input type="radio" id="rating5" name="rating" value="5" required>
             </fieldset>
 
-            <label for="installDate">Data de Instalação <span class="obrigatorio">*</span></label>
+            <label for="installDate">
+                Data de Instalação <span class="obrigatorio">*</span>
+            </label>
+
             <input type="date" id="installDate" name="installDate" required>
 
             <fieldset>
                 <legend>Quais recursos você achou úteis?</legend>
+
                 <p>Marque todos que se aplicam.</p>
 
                 <label for="durability">Durabilidade</label>
@@ -63,10 +72,16 @@
                 <input type="checkbox" id="design" name="features" value="Design">
             </fieldset>
 
-            <label for="review">Avaliação Escrita <span>(Opcional)</span></label>
+            <label for="review">
+                Avaliação Escrita <span>(Opcional)</span>
+            </label>
+
             <textarea id="review" name="review"></textarea>
 
-            <label for="userName">Seu Nome <span>(Opcional)</span></label> 
+            <label for="userName">
+                Seu Nome <span>(Opcional)</span>
+            </label>
+
             <input type="text" id="userName" name="userName">
 
             <input type="submit" value="Publicar Avaliação">
@@ -74,6 +89,8 @@
         </form>
     </main>
 
-    <!-- O footer comum do WDD131 será colocado aqui. -->
+    <footer>
+        <p>&copy; 2026 Luciane Zuse Matias</p>
+    </footer>
 </body>
 </html>
