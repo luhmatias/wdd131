@@ -1,9 +1,13 @@
-```css
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: "Montserrat", sans-serif;
     background-color: #F5E6C8;
     color: #333333;
+}
+
+h1,
+h2 {
+    font-family: "Playfair Display", serif;
 }
 
 header {
@@ -36,4 +40,3 @@ footer {
     text-align: center;
     padding: 1rem;
 }
-```
