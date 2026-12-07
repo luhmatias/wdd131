@@ -63,6 +63,18 @@ function registrarVisita() {
     }
 }
 
+function enviarFormulario(evento) {
+    evento.preventDefault();
+
+    const nome = document.querySelector("#nome").value;
+    const mensagem = document.querySelector("#mensagem-formulario");
+
+    mensagem.textContent =
+        `Obrigado, ${nome}! Sua experiência foi registrada com sucesso.`;
+
+    document.querySelector("#formulario-gato").reset();
+}
+
 document.addEventListener("DOMContentLoaded", () => {
     registrarVisita();
     mostrarGatos();
@@ -71,5 +83,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (botao) {
         botao.addEventListener("click", escolherGato);
+    }
+
+    const formulario = document.querySelector("#formulario-gato");
+
+    if (formulario) {
+        formulario.addEventListener("submit", enviarFormulario);
     }
 });
