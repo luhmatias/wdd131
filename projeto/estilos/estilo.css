@@ -69,9 +69,19 @@ h2 {
     align-items: center;
 }
 
-.hero img {
+.hero-texto {
+    min-width: 0;
+}
+
+.hero-imagem {
     width: 100%;
-    height: auto;
+}
+
+.hero-imagem img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
     border-radius: 10px;
 }
 
@@ -112,6 +122,11 @@ footer p {
     .hero,
     .cards {
         grid-template-columns: 1fr;
+    }
+
+    .hero-imagem img {
+        height: auto;
+        max-height: 350px;
     }
 
     main {
