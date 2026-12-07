@@ -1,1 +1,39 @@
+```css
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F5E6C8;
+    color: #333333;
+}
 
+header {
+    background-color: #6D4C41;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 2rem;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+section {
+    background-color: #FFFFFF;
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #6D4C41;
+}
+
+footer {
+    background-color: #6D4C41;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 1rem;
+}
+```
