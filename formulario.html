@@ -19,13 +19,13 @@
     <main>
         <form method="get" action="avaliacao.html">
 
-            <label for="produto">Nome do Produto</label>
+            <label for="produto">Nome do Produto <span class="obrigatorio">*</span></label>
             <select id="produto" name="produto" required>
                 <option value="" disabled selected>Selecione um Produto...</option>
             </select>
 
             <fieldset>
-                <legend>Classificação Geral</legend>
+                <legend>Classificação Geral <span class="obrigatorio">*</span></legend>
 
                 <label for="rating1">☆</label>
                 <input type="radio" id="rating1" name="rating" value="1" required>
@@ -43,7 +43,7 @@
                 <input type="radio" id="rating5" name="rating" value="5">
             </fieldset>
 
-            <label for="installDate">Data de Instalação</label>
+            <label for="installDate">Data de Instalação <span class="obrigatorio">*</span></label>
             <input type="date" id="installDate" name="installDate" required>
 
             <fieldset>
@@ -66,7 +66,7 @@
             <label for="review">Avaliação Escrita <span>(Opcional)</span></label>
             <textarea id="review" name="review"></textarea>
 
-            <label for="userName">Seu Nome <span>(Opcional)</span></label>
+            <label for="userName">Seu Nome <span>(Opcional)</span></label> 
             <input type="text" id="userName" name="userName">
 
             <input type="submit" value="Publicar Avaliação">
