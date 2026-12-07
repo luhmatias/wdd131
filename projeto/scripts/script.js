@@ -69,8 +69,10 @@ function enviarFormulario(evento) {
     const nome = document.querySelector("#nome").value;
     const mensagem = document.querySelector("#mensagem-formulario");
 
-    mensagem.textContent =
-        `Obrigado, ${nome}! Sua experiência foi registrada com sucesso.`;
+    if (mensagem) {
+        mensagem.textContent =
+            `Obrigado, ${nome}! Sua experiência foi registrada com sucesso.`;
+    }
 
     document.querySelector("#formulario-gato").reset();
 }
